@@ -1,5 +1,6 @@
 import * as React from 'react';
 import { Link } from 'react-router-dom';
+import { BannerMarquee } from './BannerMarquee';
 import { navLinks } from '../data/mockData';
 
 interface NavbarProps {
@@ -16,8 +17,10 @@ export const Navbar: React.FC<NavbarProps> = ({
 
   return (
     <>
-      <nav className={`bg-surface/80 dark:bg-slate-950/80 backdrop-blur-xl fixed top-0 w-full z-50 border-b border-outline-variant/10 shadow-sm ${className}`} {...props}>
-        <div className="flex justify-between items-center w-full px-6 py-4 max-w-7xl mx-auto">
+      <div className="fixed top-0 left-0 w-full z-50">
+        <BannerMarquee />
+        <nav className={`bg-surface/80 dark:bg-slate-950/80 backdrop-blur-xl w-full border-b border-outline-variant/10 shadow-sm ${className}`} {...props}>
+          <div className="flex justify-between items-center w-full px-6 py-4 max-w-7xl mx-auto">
           <div className="flex items-center gap-4">
             <span 
               className="material-symbols-outlined text-primary md:hidden cursor-pointer active:scale-90 transition-transform"
@@ -48,8 +51,9 @@ export const Navbar: React.FC<NavbarProps> = ({
           </div>
         </div>
       </nav>
+    </div>
 
-      {/* Mobile Menu Overlay */}
+    {/* Mobile Menu Overlay */}
       <div 
         className={`fixed inset-0 bg-on-surface/20 backdrop-blur-sm z-40 transition-opacity duration-300 md:hidden ${isMenuOpen ? 'opacity-100 pointer-events-auto' : 'opacity-0 pointer-events-none'}`}
         onClick={() => setIsMenuOpen(false)}

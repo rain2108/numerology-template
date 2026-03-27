@@ -50,6 +50,14 @@
   .insight-primary { animation: insight-fade 12s infinite; }
   .insight-secondary { animation: insight-fade-alt 12s infinite; opacity: 0; }
   
+  @keyframes marquee {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+  .animate-marquee {
+    animation: marquee 30s linear infinite;
+  }
+  
   .mandala-bg {
     background: radial-gradient(circle at center, transparent 0%, rgba(143, 78, 0, 0.05) 100%);
   }

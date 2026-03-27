@@ -25,8 +25,8 @@ export const Footer: React.FC<FooterProps> = ({
             </Link>
           ))}
         </div>
-        <div className="text-orange-400 dark:text-orange-500 font-body text-sm tracking-wide opacity-80">
-          &copy; 2024 VedicVibe Spiritual Numerology. All Rights Reserved.
+        <div className="text-orange-400 dark:text-orange-500 font-body text-xs md:text-sm tracking-wide opacity-80 text-center md:text-right">
+          &copy; 2024 VedicVibe Spiritual Numerology. All Rights Reserved. Owned by Transformis.
         </div>
       </div>
       {children}
