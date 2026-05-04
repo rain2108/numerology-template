@@ -1,7 +1,7 @@
 import React from 'react';
 
 export const BannerMarquee: React.FC = () => {
-  const text = "AVAILABLE FOR SALE • CONTACT HITENDERADUBEY@GMAIL.COM • OWNED BY TRANSFORMIS • ";
+  const text = "AVAILABLE FOR SALE • CONTACT jainrajat5343@gmail.com • OWNED BY TRANSFORMIS • ";
   // Repeat the text to ensure it covers more than the screen width for smooth looping
   const repeatedText = Array(10).fill(text).join("");
 
